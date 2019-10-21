@@ -1,0 +1,11 @@
+* lodash 
+* bcryptjs
+* body-parser
+* celebrate
+* cookie-parser
+* cors
+* dotenv
+* moment
+* nodemailer
+* sequelize
+* winston
